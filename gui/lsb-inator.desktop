@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=LSB-Inator
+Comment=Hide and recover messages in JPEG and PNG files
+Comment[ru]=Скрытие и извлечение сообщений из JPEG и PNG
+Exec=LSB-Inator
+Icon=lsb-inator
+Terminal=false
+Categories=Utility;Graphics;
+StartupWMClass=LSB-Inator
